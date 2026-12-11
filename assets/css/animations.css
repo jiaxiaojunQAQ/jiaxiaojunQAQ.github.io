@@ -1,0 +1,388 @@
+/* ============================================================
+   Hero banner, scrollable News, and dynamic homepage polish
+   ============================================================ */
+
+/* ---------- 1. Warm editorial theme & masthead blend ---------- */
+body {
+  background: #faf9f5;
+}
+
+.masthead {
+  background-color: rgba(250, 249, 245, 0.94);
+  backdrop-filter: blur(8px);
+}
+
+/* ---------- 2. Smooth in-page anchor scrolling ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---------- 3. Reading progress bar (top) ---------- */
+#reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  z-index: 1000;
+  background: linear-gradient(90deg, #00369f, #2563eb, #06b6d4);
+  transition: width 0.08s linear;
+  pointer-events: none;
+}
+
+/* ---------- 4. Hero banner: AI-Tech neural mesh & cyber HUD ---------- */
+.hero-banner {
+  text-align: center;
+  padding: 60px 24px 64px;
+  margin-bottom: 24px;
+  border-radius: 14px;
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow:
+    0 14px 36px rgba(5, 12, 28, 0.24),
+    inset 0 1px 0 rgba(125, 211, 252, 0.22);
+  position: relative;
+  overflow: hidden;
+  background-color: #050b18;
+  background-image:
+    /* precision tech coordinate grid */
+    linear-gradient(rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+    /* top luminous cyan-indigo energy core */
+    radial-gradient(ellipse 70% 55% at 50% -10%, rgba(14, 165, 233, 0.34), transparent 68%),
+    /* deep electric indigo glow (left) */
+    radial-gradient(ellipse 50% 65% at 10% 90%, rgba(99, 102, 241, 0.28), transparent 65%),
+    /* cyber cyan-teal glow (right) */
+    radial-gradient(ellipse 50% 65% at 92% 85%, rgba(6, 182, 212, 0.28), transparent 65%),
+    /* deep obsidian-navy tech base */
+    linear-gradient(145deg, #040814 0%, #09152b 50%, #0b1f3a 100%);
+  background-size:
+    36px 36px,
+    36px 36px,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%;
+}
+
+/* glowing top rim light */
+.hero-banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 12%;
+  right: 12%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #38bdf8, #818cf8, #22d3ee, transparent);
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* subtle scanline sheen */
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 0px,
+    rgba(255, 255, 255, 0) 3px,
+    rgba(56, 189, 248, 0.025) 4px
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  display: block;
+}
+
+.hero-title {
+  position: relative;
+  z-index: 2;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 2.3em;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #f8fafc;
+  text-shadow: 0 2px 22px rgba(4, 12, 28, 0.75);
+  letter-spacing: 0.6px;
+  line-height: 1.25;
+}
+
+.hero-name {
+  color: #38bdf8;
+  font-style: normal;
+  font-weight: 700;
+  text-shadow: 0 0 24px rgba(56, 189, 248, 0.55), 0 0 8px rgba(34, 211, 238, 0.35);
+}
+
+.hero-name .ltr {
+  display: inline-block;
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateY(14px);
+  animation: ltrReveal 0.7s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+  animation-delay: var(--d, 0s);
+  color: #38bdf8;
+  font-style: normal;
+  font-weight: 700;
+  text-shadow: 0 0 24px rgba(56, 189, 248, 0.55), 0 0 8px rgba(34, 211, 238, 0.35);
+}
+
+@keyframes ltrReveal {
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+.hero-subtitle {
+  position: relative;
+  z-index: 2;
+  font-family: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace;
+  font-size: 0.98em;
+  color: #bae6fd;
+  min-height: 1.6em;
+  font-weight: 400;
+  letter-spacing: 0.2px;
+  text-shadow: 0 1px 12px rgba(4, 12, 28, 0.8);
+}
+
+.hero-subtitle::before {
+  content: ">_ ";
+  color: #22d3ee;
+  font-weight: 600;
+}
+
+.hero-cursor {
+  display: inline-block;
+  margin-left: 2px;
+  color: #22d3ee;
+  font-weight: 700;
+  animation: cursorBlink 0.9s step-end infinite;
+}
+
+@keyframes cursorBlink {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0; }
+}
+
+@media (max-width: 600px) {
+  .hero-banner { padding: 40px 14px 48px; }
+  .hero-title { font-size: 1.55em; }
+  .hero-subtitle { font-size: 0.95em; }
+}
+
+/* ---------- 5. Recruiting / collaboration callout ---------- */
+.recruit-callout {
+  margin: 14px 0 8px;
+  padding: 12px 16px;
+  border-left: 3px solid #0284c7;
+  border-radius: 0 8px 8px 0;
+  background: rgba(14, 165, 233, 0.06);
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* ---------- 6. Scrollable News box + fade mask ---------- */
+.news-scroll-wrap {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.news-scroll-wrap::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 8px;
+  bottom: 0;
+  height: 44px;
+  background: linear-gradient(to bottom, rgba(250, 249, 245, 0), #faf9f5 88%);
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.news-scroll-wrap.at-bottom::after {
+  opacity: 0;
+}
+
+#news-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+  max-height: 340px;
+  overflow-y: auto;
+  padding-right: 10px;
+  padding-bottom: 16px;
+  scrollbar-width: thin;
+  scrollbar-color: #b6c6dd transparent;
+}
+
+#news-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+#news-list::-webkit-scrollbar-thumb {
+  background: #b6c6dd;
+  border-radius: 3px;
+}
+
+#news-list::-webkit-scrollbar-thumb:hover {
+  background: #0284c7;
+}
+
+#news-list .news-item {
+  display: block;
+  margin-bottom: 7px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background-color 0.22s ease,
+              box-shadow 0.22s ease,
+              transform 0.22s ease;
+}
+
+#news-list .news-item:hover {
+  background-color: rgba(14, 165, 233, 0.07);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transform: translateX(4px);
+}
+
+@keyframes newsPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.38); }
+  70%  { box-shadow: 0 0 0 8px rgba(14, 165, 233, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0); }
+}
+
+#news-list .news-item:first-child {
+  animation: newsPulse 2.4s ease-out 1;
+}
+
+/* ---------- 7. Section headings & link polish ---------- */
+.page__content h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  color: #141413;
+  position: relative;
+  padding-bottom: 6px;
+}
+
+.page__content h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 48px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #00369f, #06b6d4);
+  transition: width 0.4s ease;
+}
+
+.page__content h2:hover::after {
+  width: 120px;
+}
+
+.page__content a:not(.btn) {
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-repeat: no-repeat;
+  background-position: left 95%;
+  transition: background-size 0.3s ease;
+  padding-bottom: 1px;
+}
+
+.page__content a:not(.btn):hover {
+  background-size: 100% 1px;
+}
+
+/* Keep paper cards crisp on the warm background */
+.paper-box {
+  border-radius: 8px;
+  transition: background-color 0.25s ease;
+}
+
+.paper-box:hover {
+  background-color: rgba(14, 165, 233, 0.035);
+}
+
+/* Non-paper list item hover */
+.page__content > ul:not(#news-list) > li {
+  border-radius: 6px;
+  padding: 2px 6px;
+  transition: background-color 0.22s ease, transform 0.22s ease;
+}
+
+.page__content > ul:not(#news-list) > li:hover {
+  background-color: rgba(14, 165, 233, 0.065);
+  transform: translateX(4px);
+}
+
+/* ---------- 8. Sidebar magnetic avatar hover ---------- */
+.author__avatar {
+  transition: transform 0.25s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: transform;
+}
+
+.author__avatar img {
+  transition: transform 0.35s cubic-bezier(0.22, 0.61, 0.36, 1),
+              box-shadow 0.35s ease;
+}
+
+.author__avatar:hover img {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
+/* ---------- 9. Scroll reveal ---------- */
+.anim-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.55s cubic-bezier(0.22, 0.61, 0.36, 1),
+              transform 0.55s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.anim-reveal.anim-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- 10. Subtle spotlight cursor ---------- */
+#spotlight {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 999;
+  background: radial-gradient(340px circle at var(--mx, -500px) var(--my, -500px),
+                              rgba(56, 189, 248, 0.065), transparent 70%);
+  transition: opacity 0.4s ease;
+}
+
+/* ---------- 11. Respect reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .anim-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .hero-name .ltr {
+    animation: none;
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+  .hero-cursor { animation: none; }
+  #reading-progress { display: none; }
+  #news-list .news-item:first-child { animation: none; }
+}
