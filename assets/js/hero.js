@@ -267,9 +267,50 @@
     draw();
   }
 
+  /* ---------- Count-up animation for stats strip ---------- */
+  function animateCount(el, target, suffix, duration) {
+    var start = null;
+    function frame(ts) {
+      if (!start) start = ts;
+      var t = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - t, 3);
+      var val = Math.round(target * eased);
+      el.textContent = val.toLocaleString("en-US") + suffix;
+      if (t < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function setupCounters() {
+    var nums = document.querySelectorAll(".stat-number[data-count]");
+    if (!nums.length) return;
+
+    if (reduced || !("IntersectionObserver" in window)) {
+      nums.forEach(function (el) {
+        var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+        el.textContent = target.toLocaleString("en-US") + (el.getAttribute("data-suffix") || "");
+      });
+      return;
+    }
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+        var suffix = el.getAttribute("data-suffix") || "";
+        animateCount(el, target, suffix, 1100);
+        observer.unobserve(el);
+      });
+    }, { threshold: 0.3 });
+
+    nums.forEach(function (el) { observer.observe(el); });
+  }
+
   function init() {
     setupHeroCanvas();
     setupTyping();
+    setupCounters();
     setupLetterReveal();
     setupSpotlight();
     setupReadingProgress();

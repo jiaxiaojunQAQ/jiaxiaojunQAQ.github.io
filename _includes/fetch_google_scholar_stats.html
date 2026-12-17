@@ -6,13 +6,29 @@
         var gsDataBaseUrl = 'https://raw.githubusercontent.com/{{ site.repository }}/'
         {% endif %}
         $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
-            var totalCitation = data['citedby']
-            document.getElementById('total_cit').innerHTML = totalCitation;
-            var citationEles = document.getElementsByClassName('show_paper_citations')
-            Array.prototype.forEach.call(citationEles, element => {
-                var paperId = element.getAttribute('data')
-                var numCitations = data['publications'][paperId]['num_citations']
-                element.innerHTML = '| Citations: ' + numCitations;
+            if (!data || data['scholar_id'] !== 'retTWnEAAAAJ') return;
+            var citEl = document.getElementById('total_cit');
+            if (citEl && typeof data['citedby'] === 'number') {
+                citEl.setAttribute('data-count', data['citedby']);
+                citEl.innerHTML = data['citedby'].toLocaleString('en-US');
+            }
+            var hEl = document.getElementById('gs_hindex');
+            if (hEl && typeof data['hindex'] === 'number') {
+                hEl.setAttribute('data-count', data['hindex']);
+                hEl.innerHTML = data['hindex'];
+            }
+            var i10El = document.getElementById('gs_i10index');
+            if (i10El && typeof data['i10index'] === 'number') {
+                i10El.setAttribute('data-count', data['i10index']);
+                i10El.innerHTML = data['i10index'];
+            }
+            var citationEles = document.getElementsByClassName('show_paper_citations');
+            var pubs = data['publications'] || {};
+            Array.prototype.forEach.call(citationEles, function (element) {
+                var paperId = element.getAttribute('data');
+                if (pubs[paperId] && typeof pubs[paperId]['num_citations'] === 'number') {
+                    element.innerHTML = '| Citations: ' + pubs[paperId]['num_citations'];
+                }
             });
         });
     })

@@ -34,8 +34,27 @@ redirect_from:
 <div class="hero-banner">
   <div class="hero-title">Hi, I'm <span class="hero-name">Xiaojun Jia (加小俊)</span></div>
   <div class="hero-subtitle">
-    <span id="hero-typing" data-phrases='["Research Fellow @ Nanyang Technological University", "AI Security &amp; Large Model Safety Researcher", "75+ Publications @ Top AI &amp; Security Venues", "4,900+ Google Scholar Citations", "Associate Editor @ Pattern Recognition · CAE @ IEEE TIFS", "Area Chair @ ICLR 2027, ICML 2027 &amp; ACM MM 2027", "Distinguished Paper Award @ CVPR 2026 AdvML Workshop", "CIE Doctoral Dissertation Incentive Program (2025)", "Oral Papers @ CVPR 2022, AAAI 2025 &amp; ACL 2026", "Champion @ IJCAI 2025 &amp; CCDM 2024 Security Challenges"]'></span><span class="hero-cursor">|</span>
+    <span id="hero-typing" data-phrases='["Research Fellow @ Nanyang Technological University", "AI Security &amp; Large Model Safety Researcher", "75+ Publications @ Top AI &amp; Security Venues", "5,000+ Google Scholar Citations · h-index 37", "Associate Editor @ Pattern Recognition · CAE @ IEEE TIFS", "Area Chair @ ICLR 2027, ICML 2027 &amp; ACM MM 2027", "Distinguished Paper Award @ CVPR 2026 AdvML Workshop", "CIE Doctoral Dissertation Incentive Program (2025)", "Oral Papers @ CVPR 2022, AAAI 2025 &amp; ACL 2026", "Champion @ IJCAI 2025 &amp; CCDM 2024 Security Challenges"]'></span><span class="hero-cursor">|</span>
   </div>
+</div>
+
+<div class="stats-grid">
+  <a class="stat-card" href="https://scholar.google.com/citations?user=retTWnEAAAAJ">
+    <div class="stat-number" id="total_cit" data-count="5010">5,010</div>
+    <div class="stat-label">Google Scholar Citations</div>
+  </a>
+  <a class="stat-card" href="https://scholar.google.com/citations?user=retTWnEAAAAJ">
+    <div class="stat-number" id="gs_hindex" data-count="37">37</div>
+    <div class="stat-label">h-index</div>
+  </a>
+  <a class="stat-card" href="https://scholar.google.com/citations?user=retTWnEAAAAJ">
+    <div class="stat-number" id="gs_i10index" data-count="74">74</div>
+    <div class="stat-label">i10-index</div>
+  </a>
+  <a class="stat-card" href="#-publications" target="_self">
+    <div class="stat-number" data-count="75" data-suffix="+">75+</div>
+    <div class="stat-label">Top-Venue Papers</div>
+  </a>
 </div>
 
 I am a research fellow at Nanyang Technological University, working with Prof. [Yang Liu](https://personal.ntu.edu.sg/yangliu/). I received my Ph.D. Degree from the University of Chinese Academy of Sciences, advised by Professor [Xiaochun Cao](https://scst.sysu.edu.cn/members/caoxiaochun.htm). My PhD research interests include computer vision, adversarial attack, adversarial training and reinforcement learning etc. 
