@@ -38,25 +38,6 @@ redirect_from:
   </div>
 </div>
 
-<div class="stats-grid">
-  <a class="stat-card" href="https://scholar.google.com/citations?user=retTWnEAAAAJ">
-    <div class="stat-number" id="total_cit" data-count="5010">5,010</div>
-    <div class="stat-label">Google Scholar Citations</div>
-  </a>
-  <a class="stat-card" href="https://scholar.google.com/citations?user=retTWnEAAAAJ">
-    <div class="stat-number" id="gs_hindex" data-count="37">37</div>
-    <div class="stat-label">h-index</div>
-  </a>
-  <a class="stat-card" href="https://scholar.google.com/citations?user=retTWnEAAAAJ">
-    <div class="stat-number" id="gs_i10index" data-count="74">74</div>
-    <div class="stat-label">i10-index</div>
-  </a>
-  <a class="stat-card" href="#-publications" target="_self">
-    <div class="stat-number" data-count="75" data-suffix="+">75+</div>
-    <div class="stat-label">Top-Venue Papers</div>
-  </a>
-</div>
-
 I am a research fellow at Nanyang Technological University, working with Prof. [Yang Liu](https://personal.ntu.edu.sg/yangliu/). I received my Ph.D. Degree from the University of Chinese Academy of Sciences, advised by Professor [Xiaochun Cao](https://scst.sysu.edu.cn/members/caoxiaochun.htm). My PhD research interests include computer vision, adversarial attack, adversarial training and reinforcement learning etc. 
 
 I was a visiting student (Remote) from February, 2023 to September, 2023 in the [Torr Vision Group](https://torrvision.com/), University of Oxford. I was a research intern from March, 2022 to February, 2023 at Ali Group Security. I was a research intern from May, 2020 to February, 2022 at Tencent AI Lab. 
