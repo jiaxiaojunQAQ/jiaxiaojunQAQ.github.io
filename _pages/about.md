@@ -53,6 +53,7 @@ At present, I am focused on issues related to the security of large models, incl
 # 🎉 News
 
 <ul id="news-list">
+<li class="news-item">- <em>2026.12</em>: &nbsp;🎉🎉 Three papers on Agent Skill Security, T2I Safety Alignment, and Multi-Agent Topology Planning are accepted in <strong>ICLR 2027</strong>.</li>
 <li class="news-item">- <em>2026.12</em>: &nbsp;🎉🎉 Honored to serve as an <span style="color: red;"><strong>Area Chair</strong></span> for <strong>ACM MM 2027</strong>.</li>
 <li class="news-item">- <em>2026.12</em>: &nbsp;🎉🎉 One paper on Adversarial Patch Attack for Vision-Language-Action Models is accepted in <strong>TDSC 2026</strong>.</li>
 <li class="news-item">- <em>2026.12</em>: &nbsp;🎉🎉 Two papers on Adversarial Attack for Video MLLM and Backdoor Attack for LLM-Agent Skills are accepted in <strong>AAAI 2027</strong>.</li>
@@ -114,7 +115,7 @@ At present, I am focused on issues related to the security of large models, incl
 
 
 # 📝 Publications 
-Selected publications: **12** first-author, **1** co-first-author, and **25** corresponding-author papers. See [Google Scholar](https://scholar.google.com/citations?user=retTWnEAAAAJ) for the full list.
+Selected publications: **12** first-author, **1** co-first-author, and **26** corresponding-author papers. See [Google Scholar](https://scholar.google.com/citations?user=retTWnEAAAAJ) for the full list.
 
 ## ✨ First Author
 
@@ -268,6 +269,18 @@ Yilian Liu, **Xiaojun Jia(Co-First Author)**, Guoshun Nan, Jiuyang Lyu, Zhican C
 
 
 ## 🌟 Corresponding Author
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/ICLR2027_ColluSkill.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+- [ColluSkill: Adversarial Cross-Skill Composition for Evading Agent Skill Scanners](https://arxiv.org/pdf/2608.09732), <br />
+Puyu Zeng, Simeng Qin, Jingzhi Li, Ju Jia, Zheli Liu, **Xiaojun Jia(Corresponding Author)**, <br />
+**International Conference on Learning Representations 2027 (ICLR 2027)** \| [**Project**](https://arxiv.org/pdf/2608.09732)
+
+  
+</div>
+</div> 
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI2027_KSTF.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
