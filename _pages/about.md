@@ -34,7 +34,7 @@ redirect_from:
 <div class="hero-banner">
   <div class="hero-title">Hi, I'm <span class="hero-name">Xiaojun Jia (加小俊)</span></div>
   <div class="hero-subtitle">
-    <span id="hero-typing" data-phrases='["Research Fellow @ Nanyang Technological University", "AI Security &amp; Large Model Safety Researcher", "75+ Publications @ Top AI &amp; Security Venues", "4,900+ Google Scholar Citations", "Associate Editor @ Pattern Recognition · CAE @ IEEE TIFS", "Area Chair @ ICLR 2027 &amp; ICML 2027", "Distinguished Paper Award @ CVPR 2026 AdvML Workshop", "CIE Doctoral Dissertation Incentive Program (2025)", "Oral Papers @ CVPR 2022, AAAI 2025 &amp; ACL 2026", "Champion @ IJCAI 2025 &amp; CCDM 2024 Security Challenges"]'></span><span class="hero-cursor">|</span>
+    <span id="hero-typing" data-phrases='["Research Fellow @ Nanyang Technological University", "AI Security &amp; Large Model Safety Researcher", "75+ Publications @ Top AI &amp; Security Venues", "4,900+ Google Scholar Citations", "Associate Editor @ Pattern Recognition · CAE @ IEEE TIFS", "Area Chair @ ICLR 2027, ICML 2027 &amp; ACM MM 2027", "Distinguished Paper Award @ CVPR 2026 AdvML Workshop", "CIE Doctoral Dissertation Incentive Program (2025)", "Oral Papers @ CVPR 2022, AAAI 2025 &amp; ACL 2026", "Champion @ IJCAI 2025 &amp; CCDM 2024 Security Challenges"]'></span><span class="hero-cursor">|</span>
   </div>
 </div>
 
@@ -53,6 +53,7 @@ At present, I am focused on issues related to the security of large models, incl
 # 🎉 News
 
 <ul id="news-list">
+<li class="news-item">- <em>2026.12</em>: &nbsp;🎉🎉 Honored to serve as an <span style="color: red;"><strong>Area Chair</strong></span> for <strong>ACM MM 2027</strong>.</li>
 <li class="news-item">- <em>2026.12</em>: &nbsp;🎉🎉 One paper on Adversarial Patch Attack for Vision-Language-Action Models is accepted in <strong>TDSC 2026</strong>.</li>
 <li class="news-item">- <em>2026.12</em>: &nbsp;🎉🎉 Two papers on Adversarial Attack for Video MLLM and Backdoor Attack for LLM-Agent Skills are accepted in <strong>AAAI 2027</strong>.</li>
 <li class="news-item">- <em>2026.11</em>: &nbsp;🎉🎉 One paper on Transferable Targeted Attack for VLM is accepted in <strong>TIFS 2026</strong>.</li>
@@ -591,7 +592,7 @@ Bangyan He, Jian Liu, Yiming Li, Siyuan Liang, Jingzhi Li, **Xiaojun Jia(Corresp
 # 🎉 Professional Service 
 - *Associate Editor*: Pattern Recognition
 - *Consulting Area Editor*: IEEE TIFS
-- *Area Chair*: ICLR-27, ICML-27
+- *Area Chair*: ICLR-27, ICML-27, ACM MM-27
 - *Program Chair*: The 5th ICDM Machine Learning for Cybersecurity (MLC) Workshop 2025
 - *Senior Program Committee*: AAAI-26-AIA, AAAI-27-AIA
 - *Reviewer or Program Committee*: CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, AAAI, IJCAI, ACM MM, IEEE TPAMI, IEEE TIP, IEEE TIFS, IEEE TDSC, IEEE TCSVT, IEEE TII, IJCV
